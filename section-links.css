@@ -1,0 +1,24 @@
+header .hero .buttons > a,
+header > .wrap > nav > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--teal);
+  font-size: 13px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+:is(header .hero .buttons > a, header > .wrap > nav > a):hover {
+  border-color: var(--teal);
+  background: #e8f1ef;
+}
+
+:is(header .hero .buttons > a, header > .wrap > nav > a):focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
